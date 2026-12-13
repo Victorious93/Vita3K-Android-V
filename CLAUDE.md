@@ -2,7 +2,7 @@
 
 Vita3K-Android-V is the Victorious fork of [Vita3K/Vita3K-Android](https://github.com/Vita3K/Vita3K-Android), the Android branch of Vita3K, an experimental PlayStation Vita emulator. Default branch: `android`.
 
-It belongs to the Victorious gaming group (with Dolphin-V, Shipwright-Ports-V, Vita3K-Android-V, VictorLink64, victorops-zombies and BOZ), which is separate from the Victorious Fleet: do not add fleet integration (DroidCommand bridges, fleet signing key, fleet index) here.
+It belongs to the **Victorious Arcade**, the gaming group (with Dolphin-V, Shipwright-Ports-V, Vita3K-Android-V, VictorLink64, victorops-zombies and BOZ), which is separate from the Victorious Fleet: do not add fleet integration (DroidCommand bridges, fleet signing key, fleet index) here.
 
 ## State of the fork
 
